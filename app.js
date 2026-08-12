@@ -41,11 +41,7 @@ client.connect()
                             httpOnly: true
                         })
                         // notify admin dash
-                        pusher.trigger(
-                            'banking-app',
-                            'update-total-balance',
-                            await getAllBalance()
-                        )
+                        await pusher.trigger('banking-app', 'update-total-balance', await getAllBalance())
                         return res.redirect('/dashboard?uid=' + uid)
                     })
             } else {
