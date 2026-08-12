@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://cdn.tailwindcss.com"></script>
+        <title>Banking App</title>
+        <script src="https://js.pusher.com/8.6.0/pusher.min.js"></script>
+    </head>
+    <body>
+        <div class="max-w-[720px] mx-auto w-full space-y-4">
+            <div>Total balances</div>
+            <div>
+                <span>&#8358;</span>
+                <span class="total-balance text-3xl"><%= total.toLocaleString() %></span>
+            </div>
+        </div>
+        <script src="/admin.js"></script>
+    </body>
+</html>

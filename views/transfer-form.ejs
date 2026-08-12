@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://cdn.tailwindcss.com"></script>
+        <title>Banking App</title>
+    </head>
+    <body>
+        <div class="max-w-[720px] mx-auto w-full space-y-4">
+            <form action="/transfer" method="post" class="space-y-4">
+                <div class="flex rounded overflow-hidden border border-[#ddd]">
+                    <div class="p-2 w-[125px] bg-[#ddd]">recipient uid</div>
+                    <input type="text" placeholder="6a7ba9450930..." name="ruid" class="p-2">
+                </div>
+                <div class="flex rounded overflow-hidden border border-[#ddd]">
+                    <div class="p-2 w-[125px] bg-[#ddd]">amount</div>
+                    <input type="text" name="amount" placeholder="100" class="p-2">
+                </div>
+                <div class="text-xs">
+                    <span>Balance:</span>
+                    <span>&#8358; <%= user.balance.toLocaleString() %></span>
+                </div>
+                <% if (error) { %>
+                    <div class="text-red-500 text-lg"><%= error %></div>
+                <% } %>                
+                <button class="underline">send</button>
+            </form>
+        </div>
+    </body>
+</html>
